@@ -1,0 +1,301 @@
+fold,setting,round,val_pr_auc
+0,fedavg_sgd,1,0.00729
+0,fedavg_sgd,2,0.01501
+0,fedavg_sgd,3,0.01940
+0,fedavg_sgd,4,0.02130
+0,fedavg_sgd,5,0.02372
+0,fedavg_sgd,6,0.02746
+0,fedavg_sgd,7,0.03083
+0,fedavg_sgd,8,0.03442
+0,fedavg_sgd,9,0.03524
+0,fedavg_sgd,10,0.03571
+0,fedavg_sgd,11,0.03786
+0,fedavg_sgd,12,0.03811
+0,fedavg_sgd,13,0.03880
+0,fedavg_sgd,14,0.04197
+0,fedavg_sgd,15,0.04142
+0,fedavg_sgd,16,0.04204
+0,fedavg_sgd,17,0.04403
+0,fedavg_sgd,18,0.04376
+0,fedavg_sgd,19,0.04388
+0,fedavg_sgd,20,0.04641
+0,fedavg_sgd,21,0.04448
+0,fedavg_sgd,22,0.04718
+0,fedavg_sgd,23,0.04744
+0,fedavg_sgd,24,0.04690
+0,fedavg_sgd,25,0.04926
+0,fedavg_sgd,26,0.05025
+0,fedavg_sgd,27,0.05088
+0,fedavg_sgd,28,0.05152
+0,fedavg_sgd,29,0.05096
+0,fedavg_sgd,30,0.05337
+0,fedavg_sgd,31,0.05391
+0,fedavg_sgd,32,0.05475
+0,fedavg_sgd,33,0.05639
+0,fedavg_sgd,34,0.05600
+0,fedavg_sgd,35,0.05563
+0,fedavg_sgd,36,0.05762
+0,fedavg_sgd,37,0.06104
+0,fedavg_sgd,38,0.05881
+0,fedavg_sgd,39,0.05814
+0,fedavg_sgd,40,0.05684
+0,fedavg_sgd,41,0.06148
+0,fedavg_sgd,42,0.06202
+0,fedavg_sgd,43,0.06229
+0,fedavg_sgd,44,0.06481
+0,fedavg_sgd,45,0.06529
+0,fedavg_sgd,46,0.06260
+0,fedavg_sgd,47,0.06628
+0,fedavg_sgd,48,0.06747
+0,fedavg_sgd,49,0.07053
+0,fedavg_sgd,50,0.06973
+0,fedavg_sgd,51,0.06631
+0,fedavg_sgd,52,0.07011
+0,fedavg_sgd,53,0.06956
+0,fedavg_sgd,54,0.07288
+0,fedavg_sgd,55,0.07021
+0,fedavg_sgd,56,0.07508
+0,fedavg_sgd,57,0.07292
+0,fedavg_sgd,58,0.07732
+0,fedavg_sgd,59,0.07731
+0,fedavg_sgd,60,0.08207
+0,fedavg_sgd,61,0.08018
+0,fedavg_sgd,62,0.07782
+0,fedavg_sgd,63,0.07855
+0,fedavg_sgd,64,0.07305
+0,fedavg_sgd,65,0.08115
+0,fedavg_sgd,66,0.07969
+0,fedavg_sgd,67,0.07853
+0,fedavg_sgd,68,0.07733
+0,fedavg_sgd,69,0.08097
+0,fedavg_sgd,70,0.08480
+0,fedavg_sgd,71,0.08166
+0,fedavg_sgd,72,0.08232
+0,fedavg_sgd,73,0.08300
+0,fedavg_sgd,74,0.08242
+0,fedavg_sgd,75,0.08216
+0,fedavg_sgd,76,0.08538
+0,fedavg_sgd,77,0.08563
+0,fedavg_sgd,78,0.08443
+0,fedavg_sgd,79,0.08537
+0,fedavg_sgd,80,0.08879
+0,fedavg_sgd,81,0.08740
+0,fedavg_sgd,82,0.08567
+0,fedavg_sgd,83,0.08641
+0,fedavg_sgd,84,0.08707
+0,fedavg_sgd,85,0.08768
+0,fedavg_sgd,86,0.08962
+0,fedavg_sgd,87,0.08740
+0,fedavg_sgd,88,0.08476
+0,fedavg_sgd,89,0.08577
+0,fedavg_sgd,90,0.08601
+0,fedavg_sgd,91,0.08744
+0,fedavg_sgd,92,0.08496
+0,fedavg_sgd,93,0.08516
+0,fedavg_sgd,94,0.09159
+0,fedavg_sgd,95,0.09520
+0,fedavg_sgd,96,0.09279
+0,fedavg_sgd,97,0.09100
+0,fedavg_sgd,98,0.08955
+0,fedavg_sgd,99,0.09289
+0,fedavg_sgd,100,0.09098
+0,dp_banghi ε=8,1,0.00223
+0,dp_banghi ε=8,2,0.00612
+0,dp_banghi ε=8,3,0.00806
+0,dp_banghi ε=8,4,0.00913
+0,dp_banghi ε=8,5,0.01157
+0,dp_banghi ε=8,6,0.01432
+0,dp_banghi ε=8,7,0.01588
+0,dp_banghi ε=8,8,0.01708
+0,dp_banghi ε=8,9,0.01851
+0,dp_banghi ε=8,10,0.01834
+0,dp_banghi ε=8,11,0.01815
+0,dp_banghi ε=8,12,0.01815
+0,dp_banghi ε=8,13,0.01892
+0,dp_banghi ε=8,14,0.01956
+0,dp_banghi ε=8,15,0.02022
+0,dp_banghi ε=8,16,0.01982
+0,dp_banghi ε=8,17,0.02043
+0,dp_banghi ε=8,18,0.02081
+0,dp_banghi ε=8,19,0.02105
+0,dp_banghi ε=8,20,0.02180
+0,dp_banghi ε=8,21,0.02247
+0,dp_banghi ε=8,22,0.02270
+0,dp_banghi ε=8,23,0.02393
+0,dp_banghi ε=8,24,0.02470
+0,dp_banghi ε=8,25,0.02548
+0,dp_banghi ε=8,26,0.02613
+0,dp_banghi ε=8,27,0.02617
+0,dp_banghi ε=8,28,0.02649
+0,dp_banghi ε=8,29,0.02701
+0,dp_banghi ε=8,30,0.02691
+0,dp_banghi ε=8,31,0.02687
+0,dp_banghi ε=8,32,0.02758
+0,dp_banghi ε=8,33,0.02801
+0,dp_banghi ε=8,34,0.02832
+0,dp_banghi ε=8,35,0.02831
+0,dp_banghi ε=8,36,0.02810
+0,dp_banghi ε=8,37,0.02858
+0,dp_banghi ε=8,38,0.02874
+0,dp_banghi ε=8,39,0.02923
+0,dp_banghi ε=8,40,0.02925
+0,dp_banghi ε=8,41,0.02960
+0,dp_banghi ε=8,42,0.03014
+0,dp_banghi ε=8,43,0.02995
+0,dp_banghi ε=8,44,0.03014
+0,dp_banghi ε=8,45,0.03001
+0,dp_banghi ε=8,46,0.03086
+0,dp_banghi ε=8,47,0.03070
+0,dp_banghi ε=8,48,0.03129
+0,dp_banghi ε=8,49,0.03098
+0,dp_banghi ε=8,50,0.03038
+0,dp_banghi ε=8,51,0.03088
+0,dp_banghi ε=8,52,0.03114
+0,dp_banghi ε=8,53,0.03168
+0,dp_banghi ε=8,54,0.03241
+0,dp_banghi ε=8,55,0.03276
+0,dp_banghi ε=8,56,0.03308
+0,dp_banghi ε=8,57,0.03279
+0,dp_banghi ε=8,58,0.03392
+0,dp_banghi ε=8,59,0.03299
+0,dp_banghi ε=8,60,0.03388
+0,dp_banghi ε=8,61,0.03326
+0,dp_banghi ε=8,62,0.03411
+0,dp_banghi ε=8,63,0.03284
+0,dp_banghi ε=8,64,0.03253
+0,dp_banghi ε=8,65,0.03406
+0,dp_banghi ε=8,66,0.03337
+0,dp_banghi ε=8,67,0.03299
+0,dp_banghi ε=8,68,0.03288
+0,dp_banghi ε=8,69,0.03325
+0,dp_banghi ε=8,70,0.03312
+0,dp_banghi ε=8,71,0.03355
+0,dp_banghi ε=8,72,0.03467
+0,dp_banghi ε=8,73,0.03553
+0,dp_banghi ε=8,74,0.03379
+0,dp_banghi ε=8,75,0.03470
+0,dp_banghi ε=8,76,0.03506
+0,dp_banghi ε=8,77,0.03458
+0,dp_banghi ε=8,78,0.03408
+0,dp_banghi ε=8,79,0.03482
+0,dp_banghi ε=8,80,0.03503
+0,dp_banghi ε=8,81,0.03766
+0,dp_banghi ε=8,82,0.03513
+0,dp_banghi ε=8,83,0.03603
+0,dp_banghi ε=8,84,0.03531
+0,dp_banghi ε=8,85,0.03605
+0,dp_banghi ε=8,86,0.03548
+0,dp_banghi ε=8,87,0.03560
+0,dp_banghi ε=8,88,0.03659
+0,dp_banghi ε=8,89,0.03926
+0,dp_banghi ε=8,90,0.03914
+0,dp_banghi ε=8,91,0.04106
+0,dp_banghi ε=8,92,0.03895
+0,dp_banghi ε=8,93,0.03866
+0,dp_banghi ε=8,94,0.04075
+0,dp_banghi ε=8,95,0.04237
+0,dp_banghi ε=8,96,0.04266
+0,dp_banghi ε=8,97,0.04276
+0,dp_banghi ε=8,98,0.04026
+0,dp_banghi ε=8,99,0.04009
+0,dp_banghi ε=8,100,0.04005
+0,dp_banghi ε=1,1,0.00234
+0,dp_banghi ε=1,2,0.00613
+0,dp_banghi ε=1,3,0.00815
+0,dp_banghi ε=1,4,0.00943
+0,dp_banghi ε=1,5,0.01420
+0,dp_banghi ε=1,6,0.01641
+0,dp_banghi ε=1,7,0.01760
+0,dp_banghi ε=1,8,0.01775
+0,dp_banghi ε=1,9,0.01835
+0,dp_banghi ε=1,10,0.01900
+0,dp_banghi ε=1,11,0.01692
+0,dp_banghi ε=1,12,0.01728
+0,dp_banghi ε=1,13,0.01671
+0,dp_banghi ε=1,14,0.01722
+0,dp_banghi ε=1,15,0.01798
+0,dp_banghi ε=1,16,0.01785
+0,dp_banghi ε=1,17,0.01803
+0,dp_banghi ε=1,18,0.01933
+0,dp_banghi ε=1,19,0.01839
+0,dp_banghi ε=1,20,0.01824
+0,dp_banghi ε=1,21,0.02024
+0,dp_banghi ε=1,22,0.01923
+0,dp_banghi ε=1,23,0.02170
+0,dp_banghi ε=1,24,0.02183
+0,dp_banghi ε=1,25,0.02095
+0,dp_banghi ε=1,26,0.02188
+0,dp_banghi ε=1,27,0.02179
+0,dp_banghi ε=1,28,0.02313
+0,dp_banghi ε=1,29,0.02480
+0,dp_banghi ε=1,30,0.02387
+0,dp_banghi ε=1,31,0.02263
+0,dp_banghi ε=1,32,0.02237
+0,dp_banghi ε=1,33,0.02156
+0,dp_banghi ε=1,34,0.02265
+0,dp_banghi ε=1,35,0.02177
+0,dp_banghi ε=1,36,0.02196
+0,dp_banghi ε=1,37,0.02419
+0,dp_banghi ε=1,38,0.02468
+0,dp_banghi ε=1,39,0.02461
+0,dp_banghi ε=1,40,0.02443
+0,dp_banghi ε=1,41,0.02331
+0,dp_banghi ε=1,42,0.02320
+0,dp_banghi ε=1,43,0.02250
+0,dp_banghi ε=1,44,0.02332
+0,dp_banghi ε=1,45,0.02195
+0,dp_banghi ε=1,46,0.02196
+0,dp_banghi ε=1,47,0.02420
+0,dp_banghi ε=1,48,0.02320
+0,dp_banghi ε=1,49,0.02492
+0,dp_banghi ε=1,50,0.02391
+0,dp_banghi ε=1,51,0.02376
+0,dp_banghi ε=1,52,0.02635
+0,dp_banghi ε=1,53,0.02599
+0,dp_banghi ε=1,54,0.02460
+0,dp_banghi ε=1,55,0.02326
+0,dp_banghi ε=1,56,0.02422
+0,dp_banghi ε=1,57,0.02475
+0,dp_banghi ε=1,58,0.02540
+0,dp_banghi ε=1,59,0.02646
+0,dp_banghi ε=1,60,0.02560
+0,dp_banghi ε=1,61,0.02476
+0,dp_banghi ε=1,62,0.02423
+0,dp_banghi ε=1,63,0.02625
+0,dp_banghi ε=1,64,0.02697
+0,dp_banghi ε=1,65,0.02576
+0,dp_banghi ε=1,66,0.02576
+0,dp_banghi ε=1,67,0.02521
+0,dp_banghi ε=1,68,0.02481
+0,dp_banghi ε=1,69,0.02518
+0,dp_banghi ε=1,70,0.02654
+0,dp_banghi ε=1,71,0.02613
+0,dp_banghi ε=1,72,0.02750
+0,dp_banghi ε=1,73,0.02793
+0,dp_banghi ε=1,74,0.02717
+0,dp_banghi ε=1,75,0.02647
+0,dp_banghi ε=1,76,0.02737
+0,dp_banghi ε=1,77,0.03099
+0,dp_banghi ε=1,78,0.02677
+0,dp_banghi ε=1,79,0.02558
+0,dp_banghi ε=1,80,0.02540
+0,dp_banghi ε=1,81,0.02725
+0,dp_banghi ε=1,82,0.02636
+0,dp_banghi ε=1,83,0.02636
+0,dp_banghi ε=1,84,0.02609
+0,dp_banghi ε=1,85,0.02747
+0,dp_banghi ε=1,86,0.02682
+0,dp_banghi ε=1,87,0.02530
+0,dp_banghi ε=1,88,0.02477
+0,dp_banghi ε=1,89,0.02612
+0,dp_banghi ε=1,90,0.02661
+0,dp_banghi ε=1,91,0.02821
+0,dp_banghi ε=1,92,0.02755
+0,dp_banghi ε=1,93,0.02918
+0,dp_banghi ε=1,94,0.02778
+0,dp_banghi ε=1,95,0.02751
+0,dp_banghi ε=1,96,0.02772
+0,dp_banghi ε=1,97,0.02523
+0,dp_banghi ε=1,98,0.02504
+0,dp_banghi ε=1,99,0.02405
+0,dp_banghi ε=1,100,0.02779

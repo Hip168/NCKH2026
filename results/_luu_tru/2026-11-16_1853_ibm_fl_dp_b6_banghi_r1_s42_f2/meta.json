@@ -1,0 +1,9 @@
+{
+  "thoi_diem": "2026-11-16T18:53:00",
+  "script": "09_ibm_fl_dp.py",
+  "lenh": "scripts/09_ibm_fl_dp.py --chia b0 --client nuoc --rate 1 --rounds 100 --seed 42 --folds 2 --settings central fedavg_sgd dp_banghi --eps 8 1 --dp-lr 0.5 --dp-pos-weight 1 --dp-local-epochs 1 --dp-batch 4096 --dp-clip 1 --local-epochs 5 --batch-size 512 --pos-weight 1 --tag b6_banghi_r1_s42_f2",
+  "commit": "87bafac",
+  "co_thay_doi_chua_commit": true,
+  "thu_muc_luu_tru": "results/_luu_tru/2026-11-16_1853_ibm_fl_dp_b6_banghi_r1_s42_f2",
+  "ghi_chu": "FL+DP mức client IBM HI-Small, K=27, C=1.0, chặn q=None, folds [2], ε [8.0, 1.0], 100 vòng"
+}

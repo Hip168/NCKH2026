@@ -22,6 +22,7 @@ Ra:    results/ibm_fl_dp[_<tag>]/per_fold.csv, per_client.csv, history.csv, log.
 """
 
 import argparse
+import copy
 import math
 import time
 
@@ -89,7 +90,21 @@ def main():
     ap.add_argument("--dp-batch", type=int, default=1024, help="DP-SGD: cỡ lô kỳ vọng (lấy mẫu Poisson q = lô / n_fit)")
     ap.add_argument("--dp-local-epochs", type=float, default=1.0, help="DP-SGD: số epoch mỗi vòng")
     ap.add_argument("--dp-pos-weight", type=float, default=10.0, help="DP-SGD: hằng số công khai (D13)")
+    ap.add_argument("--ca-nhan", action="store_true",
+                    help="cá nhân hóa sau FL: mỗi client tinh chỉnh mô hình chung trên dữ liệu của mình (+tc) và trộn điểm "
+                         "với mô hình tự học (+tron, cần setting local). Chỉ dùng dữ liệu của chính client, mô hình cá nhân "
+                         "không gửi đi nên không tốn thêm ε cho mô hình chung")
+    ap.add_argument("--tc-lr", type=float, default=1e-3, help="lr Adam khi tinh chỉnh")
+    ap.add_argument("--tc-epochs", type=int, default=30, help="số epoch tinh chỉnh tối đa (dừng sớm theo val của client)")
+    ap.add_argument("--dac-trung", choices=["bang", "do_thi", "ket_hop"], default="bang",
+                    help="bang = 22 cột hiện có; do_thi = 26 cột đồ thị theo thời gian dùng được trong FL theo nước "
+                         "(14 phía gửi + 12 phía nhận phạm vi nước, scripts/b4_tinh_do_thi.py); ket_hop = cả hai (48 cột)")
+    ap.add_argument("--bo-co-dinh", type=int, default=None,
+                    help="dùng bộ dữ liệu cố định N bản ghi (scripts/b1_bo_co_dinh.py), cách A: học trên (bộ ∩ fit của B0), "
+                         "val/test là toàn bộ val/test của B0 (tỷ lệ thật). Cần --chia b0; nên đặt --rate 1")
     args = ap.parse_args()
+    if args.bo_co_dinh and args.chia != "b0":
+        raise SystemExit("--bo-co-dinh cần --chia b0")
     if args.chia == "b0" and args.seed not in B0_SEEDS:
         raise SystemExit(f"--chia b0 chỉ có seed {B0_SEEDS}")
     out = RESULTS / ("ibm_fl_dp" + (f"_{args.tag}" if args.tag else ""))
@@ -104,7 +119,23 @@ def main():
     f = pd.read_parquet(DATA_PROCESSED / f"{args.stem}_features_bank.parquet")
     f = f[f["TX_TIME_DAYS"] <= IBM_MAX_DAY].reset_index(drop=True)
     fc = feature_columns(f)
+    if args.dac_trung != "bang":
+        from fraudfl.data.dac_trung_do_thi import GRAPH_FEATURES_FL, GRAPH_FEATURES_RCV
+        g = pd.read_parquet(DATA_PROCESSED / f"{args.stem}_graph_country.parquet").set_index("TX_ID").reindex(f["TX_ID"])
+        if g.isna().any().any():
+            raise SystemExit("Đặc trưng đồ thị thiếu dòng — chạy lại scripts/b4_tinh_do_thi.py")
+        gc_ = GRAPH_FEATURES_FL + GRAPH_FEATURES_RCV
+        for c in gc_:
+            f[c] = g[c].to_numpy(np.float32)
+        fc = gc_ if args.dac_trung == "do_thi" else list(fc) + gc_
     X = f[fc].to_numpy(np.float32)
+    trong_bo = None
+    if args.bo_co_dinh:
+        import json
+        p_bo = DATA_SPLITS / f"ibm_bo_co_dinh_n{args.bo_co_dinh}.parquet"
+        trong_bo = f["TX_ID"].isin(pd.read_parquet(p_bo)["TX_ID"]).to_numpy()
+        tt = json.loads(p_bo.with_suffix(".json").read_text())
+        assert int(trong_bo.sum()) == tt["co"], "bộ cố định không khớp dữ liệu"
     y = f["LABEL"].to_numpy().astype(np.int64)
     amt, day = f["AMOUNT_USD"].to_numpy(), f["TX_TIME_DAYS"].to_numpy()
 
@@ -133,7 +164,7 @@ def main():
     cid = pd.Series(range(len(names)), index=names)[client_name].to_numpy()
     K = len(names)
     m_round = min(args.clients_per_round or K, K)
-    log(f"{args.stem} ngày 0–{IBM_MAX_DAY}: {len(f):,} gd, {y.sum():,} ca; {len(fc)} đặc trưng (view bank); "
+    log(f"{args.stem} ngày 0–{IBM_MAX_DAY}: {len(f):,} gd, {y.sum():,} ca; {len(fc)} đặc trưng ({args.dac_trung}); bộ cố định {args.bo_co_dinh or 'không'}; "
         f"K = {K} client ({desc}); {m_round} client/vòng; r = {args.rate}; "
         f"{args.rounds} vòng × {args.local_epochs} epoch; lr {args.lr}; batch {args.batch_size}; pos_weight {args.pos_weight}; "
         f"ε {args.eps}; seed {args.seed}; FedProx μ {args.prox_mu}; server lr {args.server_lr}, momentum {args.server_momentum}; C {args.clip}")
@@ -152,7 +183,8 @@ def main():
         chia = []
         for k in range(5):
             m = vai_tro(fold_b0, k)
-            chia.append((np.flatnonzero(m["fit"]), np.flatnonzero(m["val"]), np.flatnonzero(m["test"])))
+            fit_m = m["fit"] & trong_bo if trong_bo is not None else m["fit"]
+            chia.append((np.flatnonzero(fit_m), np.flatnonzero(m["val"]), np.flatnonzero(m["test"])))
     else:
         chia = []
         for k, (tr_all, te) in enumerate(skf.split(X, strat)):
@@ -215,6 +247,7 @@ def main():
                 sc[d.node_ids] = predict(model, d)
             return sc
 
+        sc_local = None                     # điểm của mô hình tự học (cho +tron)
         if "central" in args.settings:
             t0 = time.time()
             nodes = np.concatenate([d.node_ids for d in clients])
@@ -233,7 +266,46 @@ def main():
                 m = train_full_batch(TabMLP(len(fc)), d, args.lr, MAX_EPOCHS, PATIENCE, batch_size=args.batch_size,
                                      pos_weight=args.pos_weight)
                 sc[d.node_ids] = predict(m, d)
+            sc_local = sc
             report("local", sc, {"seconds": round(time.time() - t0)})
+
+        def ca_nhan(ten, m_chung):
+            """Cá nhân hóa một mô hình chung: +tc = tinh chỉnh trên dữ liệu client, giữ nếu val tốt hơn;
+            +tron = trộn α·điểm(+tc) + (1−α)·điểm(local), α chọn trên val của client trong {0, .25, .5, .75, 1}."""
+            if not args.ca_nhan:
+                return
+            t0 = time.time()
+            sc_tc = np.full(len(y), np.nan)
+            n_doi = 0
+            for d in clients:
+                p0 = predict(m_chung, d)
+                sc_tc[d.node_ids] = p0
+                yv = d.y[d.val].numpy()
+                if yv.sum() == 0 or d.n_fit == 0:          # không có ca ở val → không có căn cứ tinh chỉnh, giữ mô hình chung
+                    continue
+                torch.manual_seed(args.seed)
+                mi = train_full_batch(copy.deepcopy(m_chung), d, args.tc_lr, args.tc_epochs, 10, eval_every=2,
+                                      batch_size=args.batch_size, pos_weight=args.pos_weight)
+                p1 = predict(mi, d)
+                vm = d.val.numpy()
+                if average_precision_score(yv, p1[vm]) > average_precision_score(yv, p0[vm]):
+                    sc_tc[d.node_ids] = p1
+                    n_doi += 1
+            report(f"{ten} +tc", sc_tc, {"seconds": round(time.time() - t0), "so_client_doi": n_doi})
+            if sc_local is None:
+                return
+            sc_tr = np.full(len(y), np.nan)
+            alphas = []
+            for d in clients:
+                g, l = sc_tc[d.node_ids], sc_local[d.node_ids]
+                yv, vm = d.y[d.val].numpy(), d.val.numpy()
+                a_tot = 1.0
+                if yv.sum() > 0:
+                    a_tot = max((0.0, 0.25, 0.5, 0.75, 1.0),
+                                key=lambda a: (average_precision_score(yv, (a * g + (1 - a) * l)[vm]), a))
+                alphas.append(a_tot)
+                sc_tr[d.node_ids] = a_tot * g + (1 - a_tot) * l
+            report(f"{ten} +tron", sc_tr, {"alpha_tb": float(np.mean(alphas))})
 
         norms = []
         if "fedavg" in args.settings:
@@ -252,6 +324,7 @@ def main():
                 log(f"  Độ lớn cập nhật (FedAvg, mọi vòng × client): p10/p25/p50/p75/p90 = {q}; "
                     f"vòng 1 trung vị {nr[nr['round'] == 1]['norm'].median():.3f}, vòng cuối {nr[nr['round'] == nr['round'].max()]['norm'].median():.3f}")
             report("fedavg", full_score(m, clients), {"seconds": round(time.time() - t0)})
+            ca_nhan("fedavg", m)
 
         if "fedavg_deu" in args.settings:   # FedAvg trung bình ĐỀU (như DP) nhưng không cắt, không nhiễu — để tách nguyên nhân
             t0 = time.time()
@@ -296,6 +369,7 @@ def main():
                 history += [{"fold": k, "setting": f"dp_eps{eps:g}", **h} for h in hist]
                 report(f"dp ε={eps:g}", full_score(m, clients),
                        {"epsilon": eps, "z": z, "q": q, "noise_std": std, "seconds": round(time.time() - t0)})
+                ca_nhan(f"dp ε={eps:g}", m)
         if "fedavg_sgd" in args.settings or "dp_banghi" in args.settings:
             # DP mức bản ghi (Abadi et al., 2016): mỗi client học bằng DP-SGD trên dữ liệu của mình; bảo vệ TỪNG giao dịch.
             # Không cần trung bình đều (độ nhạy theo giao dịch, không theo client) → FedAvg theo số mẫu.
@@ -326,6 +400,7 @@ def main():
                 zs = np.array([p[2] for p in plan.values()])
                 report(ten, full_score(m, clients), {"epsilon": eps, "z_trung_vi": float(np.median(zs)),
                                                      "z_lon_nhat": float(zs.max()), "seconds": round(time.time() - t0)})
+                ca_nhan(ten, m)
         pd.DataFrame(history).to_csv(out / "history.csv", index=False, float_format="%.5f")
 
     df = pd.DataFrame(rows)

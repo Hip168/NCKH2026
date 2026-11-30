@@ -103,3 +103,28 @@ def test_script12_chia_b0_dung_vai_tro_cua_khung():
         assert np.array_equal(fit, np.flatnonzero(vt["fit"]))
         assert np.array_equal(val, np.flatnonzero(vt["val"]))
         assert np.array_equal(te, np.flatnonzero(vt["test"]))
+
+
+def test_bo_co_dinh_giu_moi_ca_duong_va_phan_tang():
+    import importlib.util
+    import sys
+    from pathlib import Path
+
+    scripts = Path(__file__).resolve().parents[1] / "scripts"
+    sys.path.insert(0, str(scripts))
+    spec = importlib.util.spec_from_file_location("bcd", scripts / "b1_bo_co_dinh.py")
+    bcd = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bcd)
+
+    rng = np.random.default_rng(0)
+    n = 20_000
+    f = pd.DataFrame({"TX_ID": rng.permutation(n) + 7, "CLIENT": rng.choice(["A", "B", "C"], n, p=[0.6, 0.3, 0.1]),
+                      "NGAY": rng.integers(0, 4, n), "LABEL": (rng.random(n) < 0.01).astype(int)})
+    tx = bcd.chon(f, 5_000, seed=1)
+    assert len(tx) == 5_000 and np.array_equal(tx, bcd.chon(f, 5_000, seed=1))          # đúng cỡ, tất định
+    assert set(f.loc[f.LABEL == 1, "TX_ID"]) <= set(tx)                                  # giữ mọi ca dương
+    am = f[(f.LABEL == 0)]
+    chon_am = am[am.TX_ID.isin(tx)]
+    ty_goc = am.groupby("CLIENT").size() / len(am)
+    ty_bo = chon_am.groupby("CLIENT").size() / len(chon_am)
+    assert (ty_goc - ty_bo).abs().max() < 0.002                                           # giữ tỷ trọng tầng

@@ -1,0 +1,109 @@
+fold,setting,client,n_test,ca_xau_test,pr_auc
+3,central,USA,459509,401,0.08987
+3,central,Germany,64166,58,0.17243
+3,central,China,52450,52,0.32549
+3,central,Switzerland,44194,30,0.12784
+3,central,India,35472,17,0.12842
+3,central,UK,34339,30,0.41367
+3,central,France,32932,34,0.14975
+3,central,Japan,32674,31,0.12227
+3,central,Israel,31911,21,0.11159
+3,central,Italy,26847,26,0.14786
+3,central,Australia,23661,13,0.11513
+3,central,Canada,23491,24,0.17877
+3,central,Spain,22179,25,0.28724
+3,central,Crypto,20426,3,0.11451
+3,central,Russia,20440,17,0.14243
+3,central,Mexico,14566,12,0.11910
+3,central,Saudi Arabia,12529,51,0.48419
+3,central,Brazil,9757,6,0.03031
+3,central,Netherlands,9562,5,0.21153
+3,central,Belgium,8142,10,0.27187
+3,central,Austria,7648,4,0.75917
+3,central,Finland,7087,13,0.48742
+3,central,Portugal,6270,5,0.08820
+3,central,Greece,5699,3,0.07126
+3,central,Ireland,3637,6,0.07074
+3,central,Slovakia,2550,4,0.42785
+3,central,_khac,3309,4,0.11672
+3,fedavg_sgd,USA,459509,401,0.08650
+3,fedavg_sgd,Germany,64166,58,0.12707
+3,fedavg_sgd,China,52450,52,0.17048
+3,fedavg_sgd,Switzerland,44194,30,0.13784
+3,fedavg_sgd,India,35472,17,0.17492
+3,fedavg_sgd,UK,34339,30,0.16145
+3,fedavg_sgd,France,32932,34,0.16202
+3,fedavg_sgd,Japan,32674,31,0.08797
+3,fedavg_sgd,Israel,31911,21,0.05636
+3,fedavg_sgd,Italy,26847,26,0.21089
+3,fedavg_sgd,Australia,23661,13,0.07437
+3,fedavg_sgd,Canada,23491,24,0.10599
+3,fedavg_sgd,Spain,22179,25,0.16698
+3,fedavg_sgd,Crypto,20426,3,0.00050
+3,fedavg_sgd,Russia,20440,17,0.13289
+3,fedavg_sgd,Mexico,14566,12,0.15865
+3,fedavg_sgd,Saudi Arabia,12529,51,0.39646
+3,fedavg_sgd,Brazil,9757,6,0.09806
+3,fedavg_sgd,Netherlands,9562,5,0.18936
+3,fedavg_sgd,Belgium,8142,10,0.22882
+3,fedavg_sgd,Austria,7648,4,0.24342
+3,fedavg_sgd,Finland,7087,13,0.28839
+3,fedavg_sgd,Portugal,6270,5,0.28368
+3,fedavg_sgd,Greece,5699,3,0.07870
+3,fedavg_sgd,Ireland,3637,6,0.08398
+3,fedavg_sgd,Slovakia,2550,4,0.35499
+3,fedavg_sgd,_khac,3309,4,0.16923
+3,dp_banghi ε=8,USA,459509,401,0.03859
+3,dp_banghi ε=8,Germany,64166,58,0.07259
+3,dp_banghi ε=8,China,52450,52,0.10406
+3,dp_banghi ε=8,Switzerland,44194,30,0.06497
+3,dp_banghi ε=8,India,35472,17,0.05953
+3,dp_banghi ε=8,UK,34339,30,0.11388
+3,dp_banghi ε=8,France,32932,34,0.05803
+3,dp_banghi ε=8,Japan,32674,31,0.08322
+3,dp_banghi ε=8,Israel,31911,21,0.02209
+3,dp_banghi ε=8,Italy,26847,26,0.06896
+3,dp_banghi ε=8,Australia,23661,13,0.06095
+3,dp_banghi ε=8,Canada,23491,24,0.03870
+3,dp_banghi ε=8,Spain,22179,25,0.06073
+3,dp_banghi ε=8,Crypto,20426,3,0.00017
+3,dp_banghi ε=8,Russia,20440,17,0.09276
+3,dp_banghi ε=8,Mexico,14566,12,0.04389
+3,dp_banghi ε=8,Saudi Arabia,12529,51,0.20525
+3,dp_banghi ε=8,Brazil,9757,6,0.04925
+3,dp_banghi ε=8,Netherlands,9562,5,0.03115
+3,dp_banghi ε=8,Belgium,8142,10,0.18825
+3,dp_banghi ε=8,Austria,7648,4,0.02817
+3,dp_banghi ε=8,Finland,7087,13,0.09142
+3,dp_banghi ε=8,Portugal,6270,5,0.07494
+3,dp_banghi ε=8,Greece,5699,3,0.07543
+3,dp_banghi ε=8,Ireland,3637,6,0.05967
+3,dp_banghi ε=8,Slovakia,2550,4,0.14760
+3,dp_banghi ε=8,_khac,3309,4,0.08506
+3,dp_banghi ε=1,USA,459509,401,0.02301
+3,dp_banghi ε=1,Germany,64166,58,0.07795
+3,dp_banghi ε=1,China,52450,52,0.06017
+3,dp_banghi ε=1,Switzerland,44194,30,0.03635
+3,dp_banghi ε=1,India,35472,17,0.08082
+3,dp_banghi ε=1,UK,34339,30,0.07590
+3,dp_banghi ε=1,France,32932,34,0.05823
+3,dp_banghi ε=1,Japan,32674,31,0.04416
+3,dp_banghi ε=1,Israel,31911,21,0.01724
+3,dp_banghi ε=1,Italy,26847,26,0.07860
+3,dp_banghi ε=1,Australia,23661,13,0.05760
+3,dp_banghi ε=1,Canada,23491,24,0.03575
+3,dp_banghi ε=1,Spain,22179,25,0.05750
+3,dp_banghi ε=1,Crypto,20426,3,0.00014
+3,dp_banghi ε=1,Russia,20440,17,0.10221
+3,dp_banghi ε=1,Mexico,14566,12,0.06008
+3,dp_banghi ε=1,Saudi Arabia,12529,51,0.21419
+3,dp_banghi ε=1,Brazil,9757,6,0.04467
+3,dp_banghi ε=1,Netherlands,9562,5,0.03041
+3,dp_banghi ε=1,Belgium,8142,10,0.10777
+3,dp_banghi ε=1,Austria,7648,4,0.01405
+3,dp_banghi ε=1,Finland,7087,13,0.06247
+3,dp_banghi ε=1,Portugal,6270,5,0.03314
+3,dp_banghi ε=1,Greece,5699,3,0.03143
+3,dp_banghi ε=1,Ireland,3637,6,0.03809
+3,dp_banghi ε=1,Slovakia,2550,4,0.31528
+3,dp_banghi ε=1,_khac,3309,4,0.07651

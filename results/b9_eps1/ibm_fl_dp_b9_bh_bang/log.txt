@@ -1,0 +1,29 @@
+HI-Small ngày 0–9: 5,077,237 gd, 4,522 ca; 22 đặc trưng (bang); bộ cố định 1000000; K = 27 client (nước (8 nước < 10,000 giao dịch gộp '_khac')); 27 client/vòng; r = 1.0; 15 vòng × 5 epoch; lr 0.005; batch 512; pos_weight 1.0; ε [1.0]; seed 42; FedProx μ 0.0; server lr 1.0, momentum 0.0; C 0.35
+Ca rửa tiền: 4,522 trên 27 client; client không có ca nào: 0; nhiều nhất 2090; trung vị 78
+
+=== Fold 0: fit (lấy mẫu) 600,700 | val 1,015,448 | test 1,015,448 ===
+  local          PR-AUC 0.0776 | TB theo client 0.1164 | Recall@1% 0.4188 | VDR@1% 0.0176
+  dp_banghi ε=1  PR-AUC 0.0283 | TB theo client 0.0640 | Recall@1% 0.3006 | VDR@1% 0.0034
+  dp_banghi ε=1 +tc PR-AUC 0.0922 | TB theo client 0.1240 | Recall@1% 0.4365 | VDR@1% 0.0216
+  dp_banghi ε=1 +tron PR-AUC 0.0868 | TB theo client 0.1285 | Recall@1% 0.4320 | VDR@1% 0.0191
+
+=== Fold 1: fit (lấy mẫu) 600,754 | val 1,015,447 | test 1,015,448 ===
+  local          PR-AUC 0.0748 | TB theo client 0.0631 | Recall@1% 0.4060 | VDR@1% 0.0993
+  dp_banghi ε=1  PR-AUC 0.0271 | TB theo client 0.0517 | Recall@1% 0.2954 | VDR@1% 0.6813
+  dp_banghi ε=1 +tc PR-AUC 0.0757 | TB theo client 0.0896 | Recall@1% 0.4381 | VDR@1% 0.0958
+  dp_banghi ε=1 +tron PR-AUC 0.0879 | TB theo client 0.0825 | Recall@1% 0.4215 | VDR@1% 0.1029
+
+=== Fold 2: fit (lấy mẫu) 599,660 | val 1,015,447 | test 1,015,447 ===
+  local          PR-AUC 0.0642 | TB theo client 0.0802 | Recall@1% 0.4319 | VDR@1% 0.6660
+  dp_banghi ε=1  PR-AUC 0.0240 | TB theo client 0.0497 | Recall@1% 0.2879 | VDR@1% 0.0708
+  dp_banghi ε=1 +tc PR-AUC 0.0746 | TB theo client 0.0924 | Recall@1% 0.4540 | VDR@1% 0.5659
+  dp_banghi ε=1 +tron PR-AUC 0.0709 | TB theo client 0.1075 | Recall@1% 0.4618 | VDR@1% 0.6489
+
+=== Trung bình qua các fold ===
+                     pr_auc  macro_pr_auc  recall@1%  vdr@1%
+setting                                                     
+local                0.0722        0.0866     0.4189  0.2610
+dp_banghi ε=1        0.0264        0.0551     0.2946  0.2518
+dp_banghi ε=1 +tc    0.0808        0.1020     0.4429  0.2278
+dp_banghi ε=1 +tron  0.0818        0.1062     0.4384  0.2570
+Đã lưu trữ: /kaggle/working/NCKH2026/results/_luu_tru/2026-11-23_1046_ibm_fl_dp_b9_bh_bang

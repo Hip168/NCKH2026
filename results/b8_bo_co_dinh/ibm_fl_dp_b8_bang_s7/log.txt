@@ -1,0 +1,83 @@
+HI-Small ngày 0–9: 5,077,237 gd, 4,522 ca; 22 đặc trưng (bang); bộ cố định 1000000; K = 27 client (nước (8 nước < 10,000 giao dịch gộp '_khac')); 27 client/vòng; r = 1.0; 30 vòng × 5 epoch; lr 0.005; batch 512; pos_weight 1.0; ε [8.0, 1.0]; seed 7; FedProx μ 0.0; server lr 1.0, momentum 0.0; C 0.35
+Ca rửa tiền: 4,522 trên 27 client; client không có ca nào: 0; nhiều nhất 2090; trung vị 78
+
+=== Fold 0: fit (lấy mẫu) 599,855 | val 1,015,448 | test 1,015,448 ===
+  central        PR-AUC 0.1474 | TB theo client 0.1795 | Recall@1% 0.5370 | VDR@1% 0.9930
+  local          PR-AUC 0.0641 | TB theo client 0.1005 | Recall@1% 0.4177 | VDR@1% 0.1650
+  fedavg         PR-AUC 0.1024 | TB theo client 0.1203 | Recall@1% 0.5028 | VDR@1% 0.5319
+  fedavg +tc     PR-AUC 0.1338 | TB theo client 0.1767 | Recall@1% 0.5271 | VDR@1% 0.5319
+  fedavg +tron   PR-AUC 0.1237 | TB theo client 0.1734 | Recall@1% 0.5061 | VDR@1% 0.5319
+  dp ε=8         PR-AUC 0.0262 | TB theo client 0.0557 | Recall@1% 0.2818 | VDR@1% 0.0035 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=8 +tc     PR-AUC 0.1069 | TB theo client 0.1235 | Recall@1% 0.4398 | VDR@1% 0.1444
+  dp ε=8 +tron   PR-AUC 0.0812 | TB theo client 0.1139 | Recall@1% 0.4232 | VDR@1% 0.1651
+  dp ε=1         PR-AUC 0.0035 | TB theo client 0.0062 | Recall@1% 0.0718 | VDR@1% 0.0002 | z=22.19, nhiễu/tham số=0.2876
+  dp ε=1 +tc     PR-AUC 0.0187 | TB theo client 0.0312 | Recall@1% 0.3193 | VDR@1% 0.5841
+  dp ε=1 +tron   PR-AUC 0.0618 | TB theo client 0.0829 | Recall@1% 0.4122 | VDR@1% 0.1520
+
+=== Fold 1: fit (lấy mẫu) 599,281 | val 1,015,447 | test 1,015,448 ===
+  central        PR-AUC 0.1265 | TB theo client 0.2162 | Recall@1% 0.5431 | VDR@1% 0.9579
+  local          PR-AUC 0.0483 | TB theo client 0.0893 | Recall@1% 0.4215 | VDR@1% 0.0166
+  fedavg         PR-AUC 0.0754 | TB theo client 0.1539 | Recall@1% 0.5055 | VDR@1% 0.9250
+  fedavg +tc     PR-AUC 0.1119 | TB theo client 0.1857 | Recall@1% 0.5343 | VDR@1% 0.5640
+  fedavg +tron   PR-AUC 0.0859 | TB theo client 0.1758 | Recall@1% 0.5066 | VDR@1% 0.5639
+  dp ε=8         PR-AUC 0.0320 | TB theo client 0.0869 | Recall@1% 0.2942 | VDR@1% 0.0012 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=8 +tc     PR-AUC 0.0914 | TB theo client 0.1188 | Recall@1% 0.4624 | VDR@1% 0.5002
+  dp ε=8 +tron   PR-AUC 0.0667 | TB theo client 0.1162 | Recall@1% 0.4569 | VDR@1% 0.5002
+  dp ε=1         PR-AUC 0.0080 | TB theo client 0.0313 | Recall@1% 0.1648 | VDR@1% 0.0231 | z=22.19, nhiễu/tham số=0.2876
+  dp ε=1 +tc     PR-AUC 0.0396 | TB theo client 0.0755 | Recall@1% 0.3938 | VDR@1% 0.0374
+  dp ε=1 +tron   PR-AUC 0.0509 | TB theo client 0.0897 | Recall@1% 0.4358 | VDR@1% 0.0376
+
+=== Fold 2: fit (lấy mẫu) 600,061 | val 1,015,447 | test 1,015,447 ===
+  central        PR-AUC 0.1263 | TB theo client 0.1890 | Recall@1% 0.5172 | VDR@1% 0.9855
+  local          PR-AUC 0.0629 | TB theo client 0.0785 | Recall@1% 0.3898 | VDR@1% 0.0079
+  fedavg         PR-AUC 0.0895 | TB theo client 0.1527 | Recall@1% 0.4452 | VDR@1% 0.0076
+  fedavg +tc     PR-AUC 0.1139 | TB theo client 0.1897 | Recall@1% 0.4784 | VDR@1% 0.0069
+  fedavg +tron   PR-AUC 0.1026 | TB theo client 0.1588 | Recall@1% 0.4707 | VDR@1% 0.0108
+  dp ε=8         PR-AUC 0.0229 | TB theo client 0.0597 | Recall@1% 0.2602 | VDR@1% 0.0042 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=8 +tc     PR-AUC 0.0785 | TB theo client 0.1055 | Recall@1% 0.3998 | VDR@1% 0.0070
+  dp ε=8 +tron   PR-AUC 0.0792 | TB theo client 0.0978 | Recall@1% 0.3953 | VDR@1% 0.0079
+  dp ε=1         PR-AUC 0.0021 | TB theo client 0.0028 | Recall@1% 0.0377 | VDR@1% 0.0017 | z=22.19, nhiễu/tham số=0.2876
+  dp ε=1 +tc     PR-AUC 0.0086 | TB theo client 0.0156 | Recall@1% 0.1883 | VDR@1% 0.0056
+  dp ε=1 +tron   PR-AUC 0.0425 | TB theo client 0.0768 | Recall@1% 0.3843 | VDR@1% 0.0079
+
+=== Fold 3: fit (lấy mẫu) 600,457 | val 1,015,447 | test 1,015,447 ===
+  central        PR-AUC 0.1150 | TB theo client 0.1972 | Recall@1% 0.5238 | VDR@1% 0.8531
+  local          PR-AUC 0.0559 | TB theo client 0.0900 | Recall@1% 0.4243 | VDR@1% 0.2892
+  fedavg         PR-AUC 0.0919 | TB theo client 0.1460 | Recall@1% 0.4785 | VDR@1% 0.7059
+  fedavg +tc     PR-AUC 0.1276 | TB theo client 0.1801 | Recall@1% 0.5105 | VDR@1% 0.5080
+  fedavg +tron   PR-AUC 0.1140 | TB theo client 0.1888 | Recall@1% 0.5006 | VDR@1% 0.5081
+  dp ε=8         PR-AUC 0.0201 | TB theo client 0.0557 | Recall@1% 0.2243 | VDR@1% 0.0019 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=8 +tc     PR-AUC 0.0656 | TB theo client 0.0929 | Recall@1% 0.4265 | VDR@1% 0.3977
+  dp ε=8 +tron   PR-AUC 0.0576 | TB theo client 0.0980 | Recall@1% 0.4199 | VDR@1% 0.4146
+  dp ε=1         PR-AUC 0.0014 | TB theo client 0.0016 | Recall@1% 0.0287 | VDR@1% 0.0002 | z=22.19, nhiễu/tham số=0.2876
+  dp ε=1 +tc     PR-AUC 0.0063 | TB theo client 0.0092 | Recall@1% 0.1061 | VDR@1% 0.0143
+  dp ε=1 +tron   PR-AUC 0.0447 | TB theo client 0.0852 | Recall@1% 0.4033 | VDR@1% 0.2891
+
+=== Fold 4: fit (lấy mẫu) 600,346 | val 1,015,448 | test 1,015,447 ===
+  central        PR-AUC 0.1203 | TB theo client 0.1932 | Recall@1% 0.5348 | VDR@1% 0.8168
+  local          PR-AUC 0.0660 | TB theo client 0.1012 | Recall@1% 0.4508 | VDR@1% 0.0383
+  fedavg         PR-AUC 0.0792 | TB theo client 0.0931 | Recall@1% 0.4807 | VDR@1% 0.6738
+  fedavg +tc     PR-AUC 0.1102 | TB theo client 0.1409 | Recall@1% 0.5039 | VDR@1% 0.1541
+  fedavg +tron   PR-AUC 0.1021 | TB theo client 0.1528 | Recall@1% 0.5028 | VDR@1% 0.1524
+  dp ε=8         PR-AUC 0.0238 | TB theo client 0.0433 | Recall@1% 0.2508 | VDR@1% 0.0005 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=8 +tc     PR-AUC 0.0725 | TB theo client 0.1048 | Recall@1% 0.4199 | VDR@1% 0.1828
+  dp ε=8 +tron   PR-AUC 0.0726 | TB theo client 0.1122 | Recall@1% 0.4398 | VDR@1% 0.1679
+  dp ε=1         PR-AUC 0.0022 | TB theo client 0.0028 | Recall@1% 0.0331 | VDR@1% 0.0001 | z=22.19, nhiễu/tham số=0.2876
+  dp ε=1 +tc     PR-AUC 0.0054 | TB theo client 0.0092 | Recall@1% 0.1094 | VDR@1% 0.0354
+  dp ε=1 +tron   PR-AUC 0.0626 | TB theo client 0.0993 | Recall@1% 0.4409 | VDR@1% 0.0601
+
+=== Trung bình qua các fold ===
+              pr_auc  macro_pr_auc  recall@1%  vdr@1%
+setting                                              
+central       0.1271        0.1950     0.5312  0.9213
+local         0.0595        0.0919     0.4208  0.1034
+fedavg        0.0877        0.1332     0.4825  0.5688
+fedavg +tc    0.1195        0.1746     0.5108  0.3530
+fedavg +tron  0.1057        0.1699     0.4973  0.3534
+dp ε=8        0.0250        0.0603     0.2623  0.0023
+dp ε=8 +tc    0.0830        0.1091     0.4297  0.2464
+dp ε=8 +tron  0.0715        0.1076     0.4270  0.2511
+dp ε=1        0.0034        0.0090     0.0672  0.0051
+dp ε=1 +tc    0.0157        0.0281     0.2234  0.1354
+dp ε=1 +tron  0.0525        0.0868     0.4153  0.1093
+Đã lưu trữ: /kaggle/working/NCKH2026/results/_luu_tru/2026-11-23_0733_ibm_fl_dp_b8_bang_s7

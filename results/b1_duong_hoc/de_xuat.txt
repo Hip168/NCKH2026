@@ -1,0 +1,1 @@
+Chưa cỡ nào đạt 95%. Cỡ lớn nhất đã chạy 1,000,000 đạt 94.9%. Nếu vẫn chọn 1 triệu vì lý do máy, ghi rõ % mất vào decisions.md (D26).

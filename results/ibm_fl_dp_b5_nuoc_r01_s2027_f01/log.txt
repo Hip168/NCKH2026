@@ -1,0 +1,26 @@
+HI-Small ngày 0–9: 5,077,237 gd, 4,522 ca; 22 đặc trưng (view bank); K = 27 client (nước (8 nước < 10,000 giao dịch gộp '_khac')); 27 client/vòng; r = 0.1; 30 vòng × 5 epoch; lr 0.005; batch 512; pos_weight 1.0; ε [8.0, 1.0]; seed 2027; FedProx μ 0.0; server lr 1.0, momentum 0.0; C 0.35
+Ca rửa tiền: 4,522 trên 27 client; client không có ca nào: 0; nhiều nhất 2090; trung vị 78
+
+=== Fold 0: fit (lấy mẫu) 307,072 | val 1,015,448 | test 1,015,448 ===
+  central        PR-AUC 0.1099 | TB theo client 0.1960 | Recall@1% 0.5282 | VDR@1% 0.9862
+  local          PR-AUC 0.0566 | TB theo client 0.1215 | Recall@1% 0.4254 | VDR@1% 0.0315
+  fedavg         PR-AUC 0.0710 | TB theo client 0.1107 | Recall@1% 0.4696 | VDR@1% 0.0241
+  dp ε=8         PR-AUC 0.0164 | TB theo client 0.0455 | Recall@1% 0.2199 | VDR@1% 0.0005 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=1         PR-AUC 0.0021 | TB theo client 0.0045 | Recall@1% 0.0265 | VDR@1% 0.0000 | z=22.19, nhiễu/tham số=0.2876
+
+=== Fold 1: fit (lấy mẫu) 307,080 | val 1,015,447 | test 1,015,448 ===
+  central        PR-AUC 0.1238 | TB theo client 0.1785 | Recall@1% 0.5542 | VDR@1% 0.7108
+  local          PR-AUC 0.0615 | TB theo client 0.0939 | Recall@1% 0.4679 | VDR@1% 0.1146
+  fedavg         PR-AUC 0.1046 | TB theo client 0.1469 | Recall@1% 0.5354 | VDR@1% 0.4015
+  dp ε=8         PR-AUC 0.0327 | TB theo client 0.0712 | Recall@1% 0.3009 | VDR@1% 0.0829 | z=3.50, nhiễu/tham số=0.0453
+  dp ε=1         PR-AUC 0.0019 | TB theo client 0.0074 | Recall@1% 0.0409 | VDR@1% 0.0078 | z=22.19, nhiễu/tham số=0.2876
+
+=== Trung bình qua các fold ===
+         pr_auc  macro_pr_auc  recall@1%  vdr@1%
+setting                                         
+central  0.1169        0.1872     0.5412  0.8485
+local    0.0591        0.1077     0.4467  0.0730
+fedavg   0.0878        0.1288     0.5025  0.2128
+dp ε=8   0.0246        0.0583     0.2604  0.0417
+dp ε=1   0.0020        0.0059     0.0337  0.0039
+Đã lưu trữ: /Users/leminhdao168/Documents/NCKH/dat-ai/results/_luu_tru/2026-11-16_1817_ibm_fl_dp_b5_nuoc_r01_s2027_f01

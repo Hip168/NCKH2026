@@ -1,0 +1,29 @@
+HI-Small ngày 0–9: 5,077,237 gd, 4,522 ca; 48 đặc trưng (ket_hop); bộ cố định 1000000; K = 27 client (nước (8 nước < 10,000 giao dịch gộp '_khac')); 27 client/vòng; r = 1.0; 10 vòng × 5 epoch; lr 0.005; batch 512; pos_weight 1.0; ε [1.0]; seed 42; FedProx μ 0.0; server lr 1.0, momentum 0.0; C 0.35
+Ca rửa tiền: 4,522 trên 27 client; client không có ca nào: 0; nhiều nhất 2090; trung vị 78
+
+=== Fold 0: fit (lấy mẫu) 600,700 | val 1,015,448 | test 1,015,448 ===
+  local          PR-AUC 0.2016 | TB theo client 0.2419 | Recall@1% 0.6088 | VDR@1% 0.0080
+  dp ε=1         PR-AUC 0.0039 | TB theo client 0.0095 | Recall@1% 0.0773 | VDR@1% 0.0038 | z=12.81, nhiễu/tham số=0.1661
+  dp ε=1 +tc     PR-AUC 0.1413 | TB theo client 0.1785 | Recall@1% 0.5569 | VDR@1% 0.0489
+  dp ε=1 +tron   PR-AUC 0.1972 | TB theo client 0.2431 | Recall@1% 0.6254 | VDR@1% 0.0490
+
+=== Fold 1: fit (lấy mẫu) 600,754 | val 1,015,447 | test 1,015,448 ===
+  local          PR-AUC 0.2074 | TB theo client 0.1896 | Recall@1% 0.5841 | VDR@1% 0.3442
+  dp ε=1         PR-AUC 0.0015 | TB theo client 0.0023 | Recall@1% 0.0321 | VDR@1% 0.2288 | z=12.81, nhiễu/tham số=0.1661
+  dp ε=1 +tc     PR-AUC 0.2246 | TB theo client 0.2436 | Recall@1% 0.5929 | VDR@1% 0.3403
+  dp ε=1 +tron   PR-AUC 0.2399 | TB theo client 0.2347 | Recall@1% 0.6095 | VDR@1% 0.3468
+
+=== Fold 2: fit (lấy mẫu) 599,660 | val 1,015,447 | test 1,015,447 ===
+  local          PR-AUC 0.1545 | TB theo client 0.2122 | Recall@1% 0.6157 | VDR@1% 0.8425
+  dp ε=1         PR-AUC 0.0011 | TB theo client 0.0013 | Recall@1% 0.0155 | VDR@1% 0.1331 | z=12.81, nhiễu/tham số=0.1661
+  dp ε=1 +tc     PR-AUC 0.0701 | TB theo client 0.0808 | Recall@1% 0.5172 | VDR@1% 0.7186
+  dp ε=1 +tron   PR-AUC 0.1511 | TB theo client 0.2107 | Recall@1% 0.6179 | VDR@1% 0.8425
+
+=== Trung bình qua các fold ===
+              pr_auc  macro_pr_auc  recall@1%  vdr@1%
+setting                                              
+local         0.1878        0.2146     0.6029  0.3982
+dp ε=1        0.0022        0.0044     0.0416  0.1219
+dp ε=1 +tc    0.1453        0.1676     0.5557  0.3693
+dp ε=1 +tron  0.1961        0.2295     0.6176  0.4127
+Đã lưu trữ: /kaggle/working/NCKH2026/results/_luu_tru/2026-11-23_1049_ibm_fl_dp_b9_10v_ket_hop

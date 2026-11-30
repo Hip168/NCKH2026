@@ -1,0 +1,321 @@
+fold,setting,client,n_test,ca_xau_test,pr_auc
+0,local,USA,459871,429,0.08060
+0,local,Germany,63997,57,0.06341
+0,local,China,52385,44,0.05815
+0,local,Switzerland,44315,27,0.09825
+0,local,India,35388,25,0.08164
+0,local,UK,34084,27,0.19038
+0,local,France,32495,30,0.05882
+0,local,Japan,32605,23,0.08161
+0,local,Israel,32117,22,0.09044
+0,local,Italy,26585,18,0.05701
+0,local,Australia,23770,19,0.04773
+0,local,Canada,23648,18,0.07251
+0,local,Spain,22353,25,0.15666
+0,local,Crypto,20605,9,0.08194
+0,local,Russia,20697,11,0.02815
+0,local,Mexico,14495,4,0.01526
+0,local,Saudi Arabia,12374,48,0.34144
+0,local,Brazil,9888,9,0.01500
+0,local,Netherlands,9455,7,0.17162
+0,local,Belgium,8145,11,0.02397
+0,local,Austria,7715,7,0.41288
+0,local,Finland,7093,16,0.15636
+0,local,Portugal,6271,5,0.01766
+0,local,Greece,5718,7,0.06443
+0,local,Ireland,3527,2,0.02136
+0,local,Slovakia,2702,2,0.26099
+0,local,_khac,3150,3,0.39495
+0,dp ε=1,USA,459871,429,0.00199
+0,dp ε=1,Germany,63997,57,0.00190
+0,dp ε=1,China,52385,44,0.00152
+0,dp ε=1,Switzerland,44315,27,0.00195
+0,dp ε=1,India,35388,25,0.00200
+0,dp ε=1,UK,34084,27,0.00195
+0,dp ε=1,France,32495,30,0.00275
+0,dp ε=1,Japan,32605,23,0.00129
+0,dp ε=1,Israel,32117,22,0.00224
+0,dp ε=1,Italy,26585,18,0.00166
+0,dp ε=1,Australia,23770,19,0.00249
+0,dp ε=1,Canada,23648,18,0.00316
+0,dp ε=1,Spain,22353,25,0.00285
+0,dp ε=1,Crypto,20605,9,0.00033
+0,dp ε=1,Russia,20697,11,0.00156
+0,dp ε=1,Mexico,14495,4,0.00134
+0,dp ε=1,Saudi Arabia,12374,48,0.01212
+0,dp ε=1,Brazil,9888,9,0.00156
+0,dp ε=1,Netherlands,9455,7,0.00216
+0,dp ε=1,Belgium,8145,11,0.00427
+0,dp ε=1,Austria,7715,7,0.00349
+0,dp ε=1,Finland,7093,16,0.00753
+0,dp ε=1,Portugal,6271,5,0.00350
+0,dp ε=1,Greece,5718,7,0.00257
+0,dp ε=1,Ireland,3527,2,0.00432
+0,dp ε=1,Slovakia,2702,2,0.01141
+0,dp ε=1,_khac,3150,3,0.00724
+0,dp ε=1 +tc,USA,459871,429,0.06338
+0,dp ε=1 +tc,Germany,63997,57,0.06770
+0,dp ε=1 +tc,China,52385,44,0.04171
+0,dp ε=1 +tc,Switzerland,44315,27,0.07497
+0,dp ε=1 +tc,India,35388,25,0.01779
+0,dp ε=1 +tc,UK,34084,27,0.05116
+0,dp ε=1 +tc,France,32495,30,0.03201
+0,dp ε=1 +tc,Japan,32605,23,0.03914
+0,dp ε=1 +tc,Israel,32117,22,0.03413
+0,dp ε=1 +tc,Italy,26585,18,0.03292
+0,dp ε=1 +tc,Australia,23770,19,0.06046
+0,dp ε=1 +tc,Canada,23648,18,0.04362
+0,dp ε=1 +tc,Spain,22353,25,0.17158
+0,dp ε=1 +tc,Crypto,20605,9,0.00095
+0,dp ε=1 +tc,Russia,20697,11,0.03289
+0,dp ε=1 +tc,Mexico,14495,4,0.01031
+0,dp ε=1 +tc,Saudi Arabia,12374,48,0.32415
+0,dp ε=1 +tc,Brazil,9888,9,0.01253
+0,dp ε=1 +tc,Netherlands,9455,7,0.00905
+0,dp ε=1 +tc,Belgium,8145,11,0.02118
+0,dp ε=1 +tc,Austria,7715,7,0.35059
+0,dp ε=1 +tc,Finland,7093,16,0.17488
+0,dp ε=1 +tc,Portugal,6271,5,0.05088
+0,dp ε=1 +tc,Greece,5718,7,0.01359
+0,dp ε=1 +tc,Ireland,3527,2,0.00432
+0,dp ε=1 +tc,Slovakia,2702,2,0.26923
+0,dp ε=1 +tc,_khac,3150,3,0.00724
+0,dp ε=1 +tron,USA,459871,429,0.09502
+0,dp ε=1 +tron,Germany,63997,57,0.06341
+0,dp ε=1 +tron,China,52385,44,0.05815
+0,dp ε=1 +tron,Switzerland,44315,27,0.09825
+0,dp ε=1 +tron,India,35388,25,0.08164
+0,dp ε=1 +tron,UK,34084,27,0.19038
+0,dp ε=1 +tron,France,32495,30,0.05882
+0,dp ε=1 +tron,Japan,32605,23,0.09124
+0,dp ε=1 +tron,Israel,32117,22,0.12358
+0,dp ε=1 +tron,Italy,26585,18,0.05701
+0,dp ε=1 +tron,Australia,23770,19,0.07679
+0,dp ε=1 +tron,Canada,23648,18,0.07251
+0,dp ε=1 +tron,Spain,22353,25,0.27651
+0,dp ε=1 +tron,Crypto,20605,9,0.08194
+0,dp ε=1 +tron,Russia,20697,11,0.08994
+0,dp ε=1 +tron,Mexico,14495,4,0.01426
+0,dp ε=1 +tron,Saudi Arabia,12374,48,0.39200
+0,dp ε=1 +tron,Brazil,9888,9,0.01699
+0,dp ε=1 +tron,Netherlands,9455,7,0.17162
+0,dp ε=1 +tron,Belgium,8145,11,0.02397
+0,dp ε=1 +tron,Austria,7715,7,0.53080
+0,dp ε=1 +tron,Finland,7093,16,0.15636
+0,dp ε=1 +tron,Portugal,6271,5,0.01766
+0,dp ε=1 +tron,Greece,5718,7,0.01359
+0,dp ε=1 +tron,Ireland,3527,2,0.00432
+0,dp ε=1 +tron,Slovakia,2702,2,0.26923
+0,dp ε=1 +tron,_khac,3150,3,0.39495
+1,local,USA,460105,437,0.10012
+1,local,Germany,64109,50,0.05967
+1,local,China,52333,46,0.04332
+1,local,Switzerland,44109,29,0.05621
+1,local,India,36258,18,0.01299
+1,local,UK,34096,22,0.16327
+1,local,France,32544,23,0.02366
+1,local,Japan,32668,21,0.02754
+1,local,Israel,32035,27,0.05500
+1,local,Italy,26563,17,0.10670
+1,local,Australia,23669,20,0.03175
+1,local,Canada,23551,17,0.03806
+1,local,Spain,22305,29,0.05136
+1,local,Crypto,20521,8,0.00661
+1,local,Russia,20195,21,0.04651
+1,local,Mexico,14332,9,0.03408
+1,local,Saudi Arabia,12300,45,0.27198
+1,local,Brazil,9733,11,0.02060
+1,local,Netherlands,9567,7,0.00934
+1,local,Belgium,8267,7,0.03148
+1,local,Austria,7658,7,0.15401
+1,local,Finland,7093,15,0.22809
+1,local,Portugal,6213,9,0.03025
+1,local,Greece,5721,5,0.01143
+1,local,Slovakia,2615,3,0.02551
+1,local,_khac,3208,1,0.00215
+1,dp ε=1,USA,460105,437,0.00227
+1,dp ε=1,Germany,64109,50,0.00470
+1,dp ε=1,China,52333,46,0.00481
+1,dp ε=1,Switzerland,44109,29,0.00428
+1,dp ε=1,India,36258,18,0.00397
+1,dp ε=1,UK,34096,22,0.00469
+1,dp ε=1,France,32544,23,0.00429
+1,dp ε=1,Japan,32668,21,0.00325
+1,dp ε=1,Israel,32035,27,0.00426
+1,dp ε=1,Italy,26563,17,0.00511
+1,dp ε=1,Australia,23669,20,0.00378
+1,dp ε=1,Canada,23551,17,0.00403
+1,dp ε=1,Spain,22305,29,0.00892
+1,dp ε=1,Crypto,20521,8,0.00075
+1,dp ε=1,Russia,20195,21,0.00559
+1,dp ε=1,Mexico,14332,9,0.00610
+1,dp ε=1,Saudi Arabia,12300,45,0.01356
+1,dp ε=1,Brazil,9733,11,0.00574
+1,dp ε=1,Netherlands,9567,7,0.00907
+1,dp ε=1,Belgium,8267,7,0.00927
+1,dp ε=1,Austria,7658,7,0.00832
+1,dp ε=1,Finland,7093,15,0.01501
+1,dp ε=1,Portugal,6213,9,0.00758
+1,dp ε=1,Greece,5721,5,0.00620
+1,dp ε=1,Slovakia,2615,3,0.01050
+1,dp ε=1,_khac,3208,1,0.01220
+1,dp ε=1 +tc,USA,460105,437,0.06340
+1,dp ε=1 +tc,Germany,64109,50,0.04013
+1,dp ε=1 +tc,China,52333,46,0.02167
+1,dp ε=1 +tc,Switzerland,44109,29,0.03531
+1,dp ε=1 +tc,India,36258,18,0.00998
+1,dp ε=1 +tc,UK,34096,22,0.13166
+1,dp ε=1 +tc,France,32544,23,0.01310
+1,dp ε=1 +tc,Japan,32668,21,0.01387
+1,dp ε=1 +tc,Israel,32035,27,0.02121
+1,dp ε=1 +tc,Italy,26563,17,0.03854
+1,dp ε=1 +tc,Australia,23669,20,0.04792
+1,dp ε=1 +tc,Canada,23551,17,0.05083
+1,dp ε=1 +tc,Spain,22305,29,0.05390
+1,dp ε=1 +tc,Crypto,20521,8,0.00484
+1,dp ε=1 +tc,Russia,20195,21,0.03558
+1,dp ε=1 +tc,Mexico,14332,9,0.01236
+1,dp ε=1 +tc,Saudi Arabia,12300,45,0.23149
+1,dp ε=1 +tc,Brazil,9733,11,0.00998
+1,dp ε=1 +tc,Netherlands,9567,7,0.04352
+1,dp ε=1 +tc,Belgium,8267,7,0.01421
+1,dp ε=1 +tc,Austria,7658,7,0.17321
+1,dp ε=1 +tc,Finland,7093,15,0.20220
+1,dp ε=1 +tc,Portugal,6213,9,0.00639
+1,dp ε=1 +tc,Greece,5721,5,0.00735
+1,dp ε=1 +tc,Slovakia,2615,3,0.01403
+1,dp ε=1 +tc,_khac,3208,1,0.00251
+1,dp ε=1 +tron,USA,460105,437,0.10012
+1,dp ε=1 +tron,Germany,64109,50,0.05967
+1,dp ε=1 +tron,China,52333,46,0.04332
+1,dp ε=1 +tron,Switzerland,44109,29,0.05621
+1,dp ε=1 +tron,India,36258,18,0.01249
+1,dp ε=1 +tron,UK,34096,22,0.16327
+1,dp ε=1 +tron,France,32544,23,0.02366
+1,dp ε=1 +tron,Japan,32668,21,0.02754
+1,dp ε=1 +tron,Israel,32035,27,0.05500
+1,dp ε=1 +tron,Italy,26563,17,0.10670
+1,dp ε=1 +tron,Australia,23669,20,0.03175
+1,dp ε=1 +tron,Canada,23551,17,0.03806
+1,dp ε=1 +tron,Spain,22305,29,0.05136
+1,dp ε=1 +tron,Crypto,20521,8,0.00661
+1,dp ε=1 +tron,Russia,20195,21,0.06089
+1,dp ε=1 +tron,Mexico,14332,9,0.03408
+1,dp ε=1 +tron,Saudi Arabia,12300,45,0.27198
+1,dp ε=1 +tron,Brazil,9733,11,0.01561
+1,dp ε=1 +tron,Netherlands,9567,7,0.00934
+1,dp ε=1 +tron,Belgium,8267,7,0.03148
+1,dp ε=1 +tron,Austria,7658,7,0.15401
+1,dp ε=1 +tron,Finland,7093,15,0.29999
+1,dp ε=1 +tron,Portugal,6213,9,0.03025
+1,dp ε=1 +tron,Greece,5721,5,0.01143
+1,dp ε=1 +tron,Slovakia,2615,3,0.01614
+1,dp ε=1 +tron,_khac,3208,1,0.00215
+2,local,USA,459572,413,0.07477
+2,local,Germany,64362,52,0.04965
+2,local,China,52203,55,0.06020
+2,local,Switzerland,44098,30,0.14963
+2,local,India,35697,22,0.06125
+2,local,UK,33987,33,0.22839
+2,local,France,32985,31,0.15276
+2,local,Japan,32540,27,0.12163
+2,local,Israel,31846,23,0.08002
+2,local,Italy,26846,25,0.08645
+2,local,Australia,23780,13,0.02106
+2,local,Canada,23609,17,0.06449
+2,local,Spain,22376,28,0.14570
+2,local,Crypto,20486,8,0.00447
+2,local,Russia,20320,11,0.01604
+2,local,Mexico,14299,12,0.04153
+2,local,Saudi Arabia,12571,44,0.26727
+2,local,Brazil,9799,7,0.14771
+2,local,Netherlands,9591,4,0.00955
+2,local,Belgium,8349,6,0.03419
+2,local,Austria,7735,6,0.01976
+2,local,Finland,7065,12,0.08178
+2,local,Portugal,6181,9,0.02097
+2,local,Greece,5691,8,0.01580
+2,local,Ireland,3585,2,0.01514
+2,local,Slovakia,2582,2,0.01566
+2,local,_khac,3292,3,0.18011
+2,dp ε=1,USA,459572,413,0.00241
+2,dp ε=1,Germany,64362,52,0.00366
+2,dp ε=1,China,52203,55,0.00622
+2,dp ε=1,Switzerland,44098,30,0.00254
+2,dp ε=1,India,35697,22,0.00362
+2,dp ε=1,UK,33987,33,0.00669
+2,dp ε=1,France,32985,31,0.00741
+2,dp ε=1,Japan,32540,27,0.00577
+2,dp ε=1,Israel,31846,23,0.00434
+2,dp ε=1,Italy,26846,25,0.01124
+2,dp ε=1,Australia,23780,13,0.00574
+2,dp ε=1,Canada,23609,17,0.00550
+2,dp ε=1,Spain,22376,28,0.00711
+2,dp ε=1,Crypto,20486,8,0.00062
+2,dp ε=1,Russia,20320,11,0.00234
+2,dp ε=1,Mexico,14299,12,0.00663
+2,dp ε=1,Saudi Arabia,12571,44,0.01115
+2,dp ε=1,Brazil,9799,7,0.24346
+2,dp ε=1,Netherlands,9591,4,0.02305
+2,dp ε=1,Belgium,8349,6,0.00342
+2,dp ε=1,Austria,7735,6,0.02644
+2,dp ε=1,Finland,7065,12,0.00703
+2,dp ε=1,Portugal,6181,9,0.00698
+2,dp ε=1,Greece,5691,8,0.00599
+2,dp ε=1,Ireland,3585,2,0.00203
+2,dp ε=1,Slovakia,2582,2,0.02373
+2,dp ε=1,_khac,3292,3,0.03524
+2,dp ε=1 +tc,USA,459572,413,0.05386
+2,dp ε=1 +tc,Germany,64362,52,0.03922
+2,dp ε=1 +tc,China,52203,55,0.06635
+2,dp ε=1 +tc,Switzerland,44098,30,0.08803
+2,dp ε=1 +tc,India,35697,22,0.04329
+2,dp ε=1 +tc,UK,33987,33,0.15897
+2,dp ε=1 +tc,France,32985,31,0.13914
+2,dp ε=1 +tc,Japan,32540,27,0.15839
+2,dp ε=1 +tc,Israel,31846,23,0.08941
+2,dp ε=1 +tc,Italy,26846,25,0.06539
+2,dp ε=1 +tc,Australia,23780,13,0.02963
+2,dp ε=1 +tc,Canada,23609,17,0.05328
+2,dp ε=1 +tc,Spain,22376,28,0.15321
+2,dp ε=1 +tc,Crypto,20486,8,0.00475
+2,dp ε=1 +tc,Russia,20320,11,0.01534
+2,dp ε=1 +tc,Mexico,14299,12,0.01811
+2,dp ε=1 +tc,Saudi Arabia,12571,44,0.22185
+2,dp ε=1 +tc,Brazil,9799,7,0.12760
+2,dp ε=1 +tc,Netherlands,9591,4,0.02053
+2,dp ε=1 +tc,Belgium,8349,6,0.02529
+2,dp ε=1 +tc,Austria,7735,6,0.01447
+2,dp ε=1 +tc,Finland,7065,12,0.13598
+2,dp ε=1 +tc,Portugal,6181,9,0.02353
+2,dp ε=1 +tc,Greece,5691,8,0.13207
+2,dp ε=1 +tc,Ireland,3585,2,0.00203
+2,dp ε=1 +tc,Slovakia,2582,2,0.02506
+2,dp ε=1 +tc,_khac,3292,3,0.34459
+2,dp ε=1 +tron,USA,459572,413,0.07773
+2,dp ε=1 +tron,Germany,64362,52,0.04312
+2,dp ε=1 +tron,China,52203,55,0.06020
+2,dp ε=1 +tron,Switzerland,44098,30,0.10117
+2,dp ε=1 +tron,India,35697,22,0.04685
+2,dp ε=1 +tron,UK,33987,33,0.17628
+2,dp ε=1 +tron,France,32985,31,0.16299
+2,dp ε=1 +tron,Japan,32540,27,0.17645
+2,dp ε=1 +tron,Israel,31846,23,0.08002
+2,dp ε=1 +tron,Italy,26846,25,0.08645
+2,dp ε=1 +tron,Australia,23780,13,0.03132
+2,dp ε=1 +tron,Canada,23609,17,0.08268
+2,dp ε=1 +tron,Spain,22376,28,0.14570
+2,dp ε=1 +tron,Crypto,20486,8,0.00488
+2,dp ε=1 +tron,Russia,20320,11,0.01643
+2,dp ε=1 +tron,Mexico,14299,12,0.04153
+2,dp ε=1 +tron,Saudi Arabia,12571,44,0.29357
+2,dp ε=1 +tron,Brazil,9799,7,0.14771
+2,dp ε=1 +tron,Netherlands,9591,4,0.02053
+2,dp ε=1 +tron,Belgium,8349,6,0.02546
+2,dp ε=1 +tron,Austria,7735,6,0.01650
+2,dp ε=1 +tron,Finland,7065,12,0.08178
+2,dp ε=1 +tron,Portugal,6181,9,0.02353
+2,dp ε=1 +tron,Greece,5691,8,0.01580
+2,dp ε=1 +tron,Ireland,3585,2,0.01514
+2,dp ε=1 +tron,Slovakia,2582,2,0.01566
+2,dp ε=1 +tron,_khac,3292,3,0.18011

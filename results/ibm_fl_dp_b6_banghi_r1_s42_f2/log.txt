@@ -1,0 +1,17 @@
+HI-Small ngày 0–9: 5,077,237 gd, 4,522 ca; 22 đặc trưng (view bank); K = 27 client (nước (8 nước < 10,000 giao dịch gộp '_khac')); 27 client/vòng; r = 1.0; 100 vòng × 5 epoch; lr 0.005; batch 512; pos_weight 1.0; ε [8.0, 1.0]; seed 42; FedProx μ 0.0; server lr 1.0, momentum 0.0; C 1.0
+Ca rửa tiền: 4,522 trên 27 client; client không có ca nào: 0; nhiều nhất 2090; trung vị 78
+
+=== Fold 2: fit (lấy mẫu) 3,046,343 | val 1,015,447 | test 1,015,447 ===
+  central        PR-AUC 0.1068 | TB theo client 0.1592 | Recall@1% 0.5216 | VDR@1% 0.9120
+  fedavg_sgd     PR-AUC 0.0878 | TB theo client 0.1538 | Recall@1% 0.4817 | VDR@1% 0.6459
+  dp_banghi ε=8  PR-AUC 0.0366 | TB theo client 0.0760 | Recall@1% 0.3677 | VDR@1% 0.0738
+  dp_banghi ε=1  PR-AUC 0.0269 | TB theo client 0.0577 | Recall@1% 0.3178 | VDR@1% 0.2182
+
+=== Trung bình qua các fold ===
+               pr_auc  macro_pr_auc  recall@1%  vdr@1%
+setting                                               
+central        0.1068        0.1592     0.5216  0.9120
+fedavg_sgd     0.0878        0.1538     0.4817  0.6459
+dp_banghi ε=8  0.0366        0.0760     0.3677  0.0738
+dp_banghi ε=1  0.0269        0.0577     0.3178  0.2182
+Đã lưu trữ: /Users/leminhdao168/Documents/NCKH/dat-ai/results/_luu_tru/2026-11-16_1853_ibm_fl_dp_b6_banghi_r1_s42_f2
